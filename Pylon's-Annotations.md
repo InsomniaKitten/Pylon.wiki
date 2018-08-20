@@ -1,7 +1,7 @@
 # @Mod
 
 ### Usage
-The `@Mod` annotation is used by Pylon to generate the core information of your Rift mod's metadata at compile time. Compiled source can only ever contain one `@Mod` annotation, and the processor will throw an exception if this expecation is not met.
+The `@Mod` annotation is used by Pylon to generate the core information of your [Rift mod's metadata](https://github.com/DimensionalDevelopment/Rift/wiki/Making-mods-with-Rift#riftmod.json) at compile time. Compiled source can only ever contain one `@Mod` annotation, and the processor will throw an exception if this expecation is not met.
 
 ### Values
 Within the `@Mod` annotation, you will find five parameters. Only two of these required, those being `id` and `version`. The rest are completely optional, however a `name` will always be generated in the resulting `riftmod.json`. If the `name` is left empty in the annotation, it will default to the mod's `id`.
@@ -40,7 +40,7 @@ import net.insomniakitten.pylon.annotation.Mod;
 
 ## Usage
 
-The `@Listener` annotation is used by Pylon to declare the annotated class as a listener class in your Rift mod's metadata at compile time. Source can contain as many listener classes as the heart desires, however the processor will throw an exception if `@Listener` annotations are present in source that contains no `@Mod` annotation. 
+The `@Listener` annotation is used by Pylon to declare the annotated class as a listener class in your [Rift mod's metadata](https://github.com/DimensionalDevelopment/Rift/wiki/Making-mods-with-Rift#riftmod.json) at compile time. Source can contain as many listener classes as the heart desires, however the processor will throw an exception if `@Listener` annotations are present in source that contains no `@Mod` annotation. 
 
 ### Values
 
